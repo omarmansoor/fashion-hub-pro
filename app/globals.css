@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5EFE4;
+  --foreground: #2E0813;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Antique Luxury palette — deep wine/burgundy (structure) + antique gold
+     (main CTA/accent) + deep red (secondary accent) + warm ivory background */
+  --color-plum-50: #F3E7EA;
+  --color-plum-100: #E0C2C9;
+  --color-plum-600: #6B1830;
+  --color-plum-700: #4A0E1F;
+  --color-plum-800: #3D0C1F;
+  --color-plum-900: #2E0813;
+
+  --color-rani-50: #F6E9EC;
+  --color-rani-100: #E3BEC8;
+  --color-rani-500: #A5294A;
+  --color-rani-600: #8A1F3D;
+  --color-rani-700: #6B1830;
+
+  --color-saffron-100: #F0DFA8;
+  --color-saffron-500: #E0BC5C;
+  --color-saffron-600: #C9A227;
+  --color-saffron-700: #8A6D18;
+
+  --color-bazaar-teal-50: #E6F4F1;
+  --color-bazaar-teal-600: #067D62;
+  --color-bazaar-teal-800: #045C48;
+
+  --color-cream-50: #F5EFE4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #F5EFE4;
+    --foreground: #2E0813;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
